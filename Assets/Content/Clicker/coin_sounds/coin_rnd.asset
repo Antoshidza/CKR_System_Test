@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-8959541125619645168
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_3_{-8959541125619645168}
+  m_AudioClip: {fileID: 8300000, guid: 5671d5483395f4d3abb7d9d0380a5e88, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-7797165599942127519
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_5_{-7797165599942127519}
+  m_AudioClip: {fileID: 8300000, guid: fdaeafd0ec4bd498b881339b20540086, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-7367215649474960928
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_7_{-7367215649474960928}
+  m_AudioClip: {fileID: 8300000, guid: 23dacc4e032dc4e8dad8bcce34325da9, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3926797540235438891
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_1_{-3926797540235438891}
+  m_AudioClip: {fileID: 8300000, guid: 40e630d41bb1e4c1e87138e688a1f997, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2448797408116631530
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_4_{-2448797408116631530}
+  m_AudioClip: {fileID: 8300000, guid: 7cea223de336841ecb76cfb22dd88567, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-1931329697525259573
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_8_{-1931329697525259573}
+  m_AudioClip: {fileID: 8300000, guid: 8c57384ed2fd44d679f385c64e5bd975, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-112273701703376339
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_11_{-112273701703376339}
+  m_AudioClip: {fileID: 8300000, guid: 2e1c0edfc97324f3cbdc4ed5f343753b, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1306552379363157530
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_2_{1306552379363157530}
+  m_AudioClip: {fileID: 8300000, guid: 0b5de865586844050b285d4a3fd6b033, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2025620486688704648
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_6_{2025620486688704648}
+  m_AudioClip: {fileID: 8300000, guid: 23ab272e3ba25450ea31f566494ac12b, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2456702399775083197
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_9_{2456702399775083197}
+  m_AudioClip: {fileID: 8300000, guid: 7e154b08d67ba4bfab784907698276ac, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &3860423870590752649
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_10_{3860423870590752649}
+  m_AudioClip: {fileID: 8300000, guid: 73bdaf6fa4a24459eb2b7e420333a198, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: coin_rnd
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: -3926797540235438891}
+  - {fileID: 1306552379363157530}
+  - {fileID: -8959541125619645168}
+  - {fileID: -2448797408116631530}
+  - {fileID: -7797165599942127519}
+  - {fileID: 2025620486688704648}
+  - {fileID: -7367215649474960928}
+  - {fileID: -1931329697525259573}
+  - {fileID: 2456702399775083197}
+  - {fileID: 3860423870590752649}
+  - {fileID: -112273701703376339}
+  m_AvoidRepeatingLast: 1
+  m_PlaybackMode: 2
+  m_TriggerMode: 1
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 1
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0

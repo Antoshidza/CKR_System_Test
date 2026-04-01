@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2cd510151d44a63be2906a4781694fb, type: 3}
+  m_Name: ClickerConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Source.Clicker.Config
+  <MaxEnergy>k__BackingField: 1000
+  <InitialEnergy>k__BackingField: 1000
+  <EnergyAutoRecoveryInterval>k__BackingField: 10
+  <EnergyAutoRecoveryAmount>k__BackingField: 10
+  <InitialGold>k__BackingField: 0
+  <GoldGainPerEarn>k__BackingField: 1
+  <EnergyWastePerEarn>k__BackingField: 1
+  <AutoEarnInterval>k__BackingField: 3
